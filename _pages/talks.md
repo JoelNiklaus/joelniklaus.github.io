@@ -5,6 +5,7 @@ title: Talks
 
 ## Industry Workshops
 
+- Your Benchmark Score Is a Harness Score **Workshop @ AI Dev NYC (Part 1)**, New York City, 30th of November 2026 ([Presentation](https://docs.google.com/presentation/d/1i5OSZgXPKEAmq3hpfAjzUFfGfWSnwHQeu88VxN_q0k8/preview), [Workshop materials](https://github.com/JoelNiklaus/aidev-harness-workshop/tree/main/part1-leaderboard))
 - Evaluating Legal AI Systems @ [Homburger](https://www.homburger.ch/en) AI Series, Zurich, 8th of April 2026 ([Presentation](https://docs.google.com/presentation/d/1n-_N7Z86cm7Kj0A29kFCDN6mNlCwsLu97gyN_OTsLes/edit?usp=sharing))
 - AI for Software Development @ **[Fincons](https://www.finconsgroup.com/) Rowing Sessions**, Bern, 27th of April 2023
 
